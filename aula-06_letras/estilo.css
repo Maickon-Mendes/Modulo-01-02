@@ -1,0 +1,80 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+@font-face{
+  font-family:'love' ;
+  src: url('/aula-06_letras/fontes/LOLII___.TTF') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  /*procurar os tipos de formatos*/
+}
+
+body {
+  background-color: #333;
+  line-height: 1.5;
+  font:normal normal 1em sans-serif
+}
+
+main {
+  background-color: #ffffffab;
+  width: 600px;
+  margin: auto;
+  min-height: 80vh;
+  border-radius: 10px;
+  box-shadow: 3px 3px 10px rgba(157, 255, 0, 0.692);
+}
+
+h1 {
+  color: #000;
+  padding: 10px;
+  text-align: center;
+  text-shadow: 1px 1px 1px rgba(19, 31, 0, 0.408);
+  box-shadow: 1px 1px 5px rgba(19, 31, 0, 0.408);
+  margin: 16px;
+  border-radius: 5px;
+}
+
+h2 {
+  padding: 10px;
+  margin: 16px;
+  font-weight: 600;
+}
+
+ul {
+  padding-left: 0;
+}
+
+.lista-sem-marcador {
+  list-style: none;
+  margin: 0;
+}
+
+.lista-sem-marcador li {
+  color: #000;
+  padding: 10px;
+  box-shadow: 1px 1px 5px rgba(19, 31, 0, 0.408);
+  margin: 16px;
+  border-radius: 5px;
+ 
+  /* RESOEITAR ESSA ORDEM PARA USAR UMA SHORTHAND
+  font-style: normal;
+  font-weight: normal;
+  font-size: 1em;
+  font-family: sans-serif;
+ 
+  font:normal normal 1em sans-serif ; */
+}
+
+.fontePerso{
+  font-family: 'love';
+  font-size: 1em;
+}
+p{
+  text-align: justify;
+  text-indent: 20px;
+  margin: 16px;
+
+}
